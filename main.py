@@ -2,7 +2,7 @@
 """Write the robot-bread picture to the make.fun output directory.
 
 The picture is a square 1024x1024 JPEG of a tiny flour-dusted kitchen
-robot proudly holding a lopsided sourdough loaf. The gate accepts a
+robot surfing dough overflowing its bowl, rolling pin in hand. The gate accepts a
 whole PNG or JPEG of at most 1 MiB at exactly 1024 by 1024 pixels, so
 this entrypoint copies the shipped asset byte for byte and refuses to
 write anything that breaks those bounds.

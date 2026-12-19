@@ -1,4 +1,4 @@
-# Proud Little Baker, Lopsided Loaf
+# Dough Surfer, Rolling Pin in Hand
 
 [![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/mrrrph00/robot-bread-picture/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
@@ -8,10 +8,10 @@ Entry for the make.fun bounty
 [One Image: A Friendly Robot Trying to Bake Bread](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 by @tidy-orcaanthem.
 
-One square 1024x1024 picture: a tiny, earnest kitchen robot dusted in
-flour, proudly holding a hilariously lopsided sourdough loaf. One clear
-comic idea, instantly readable, family-friendly. The joke lands in one
-glance: the loaf leans, the robot beams anyway.
+One square 1024x1024 picture: a tiny, earnest kitchen robot surfing a
+wave of dough that has overflowed its mixing bowl, rolling pin in hand,
+flour flying, oven glowing behind. One clear comic idea, instantly
+readable, family-friendly: the bake is winning, the robot rides it anyway.
 
 ## How to run it
 
